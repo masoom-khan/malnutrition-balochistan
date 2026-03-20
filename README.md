@@ -1,6 +1,6 @@
 # Malnutrition in Balochistan — District-Level Analysis
 
-Balochistan has some of the worst child malnutrition indicators in South Asia, and the data is usually fragmented across districts and programme databases. I put this analysis together while supporting WFP nutrition programmes at Azat Foundation — the goal was to build a consolidated district-level picture that programme teams could use for targeting decisions.
+Balochistan has some of the worst child malnutrition indicators in South Asia, and the data is usually fragmented across districts and programme databases. I put this analysis together while supporting WFP nutrition programmes at Azat Foundation, the goal was to build a consolidated district-level picture that programme teams could use for targeting decisions.
 
 ---
 
@@ -39,5 +39,5 @@ jupyter notebook malnutrition_analysis.ipynb
 
 ---
 
-**Muhammad Masoom Khan** — Data Analyst | MSF Holland  
+**Muhammad Masoom Khan**
 [Portfolio](https://masoom-khan.github.io) · [LinkedIn](https://www.linkedin.com/in/muhammadmasoomkhan/)
